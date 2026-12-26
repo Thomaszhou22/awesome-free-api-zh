@@ -1696,7 +1696,7 @@ This list includes all of them, plus China-specific APIs, with clear annotations
 
 ## Shopping
 
-> 16 APIs
+> 17 APIs
 
 | API | Description | Auth |
 |-----|-------------|------|
@@ -1714,6 +1714,7 @@ This list includes all of them, plus China-specific APIs, with clear annotations
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` |
 | [Rappi](https://dev-portal.rappi.com/) | Manage orders from Rappi's app | `OAuth` |
 | [Shopee](https://open.shopee.com/documents?version=1) | Shopee's official API for integration of various services from Shopee | `apiKey` |
+| [Shuka Planet](https://shukaplanet.com/en/) | AI subscription price comparison with a free public price JSON API (operator-submitted; also sells subscriptions) | No |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | `apiKey` |
 
